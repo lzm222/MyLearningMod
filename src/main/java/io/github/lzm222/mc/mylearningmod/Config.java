@@ -1,4 +1,4 @@
-package io.github.lzm222.mc.examplemod;
+package io.github.lzm222.mc.mylearningmod;
 
 import java.util.List;
 
