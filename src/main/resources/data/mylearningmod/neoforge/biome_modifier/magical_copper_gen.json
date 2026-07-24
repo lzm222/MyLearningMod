@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#c:is_overworld",
+  "features": "mylearningmod:ore_magical_copper",
+  "step": "underground_ores"
+}

@@ -1,13 +1,11 @@
 {
-  "itemGroup.examplemod": "Example Mod Tab",
-  "block.examplemod.example_block": "Example Block",
-  "item.examplemod.example_item": "Example Item",
+  "itemGroup.mylearningmod": "My Learning Mod",
+  "block.mylearningmod.magical_copper_ore": "神秘铜矿",
+  "item.mylearningmod.raw_magical_copper": "神秘粗铜",
+  "item.mylearningmod.magical_copper_ingot": "神秘铜锭",
 
-  "examplemod.configuration.title": "Example Mod Configs",
-  "examplemod.configuration.section.examplemod.common.toml": "Example Mod Configs",
-  "examplemod.configuration.section.examplemod.common.toml.title": "Example Mod Configs",
-  "examplemod.configuration.items": "Item List",
-  "examplemod.configuration.logDirtBlock": "Log Dirt Block",
-  "examplemod.configuration.magicNumberIntroduction": "Magic Number Text",
-  "examplemod.configuration.magicNumber": "Magic Number"
+  "mylearningmod.configuration.title": "My Learning Mod Configs1",
+  "mylearningmod.configuration.section.mylearningmod.common.toml": "My Learning Mod Configs2",
+  "mylearningmod.configuration.section.mylearningmod.common.toml.title": "My Learning Mod Configs3",
+  "mylearningmod.configuration.enabled": "是否启用模组(目前还没啥用...)"
 }

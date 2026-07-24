@@ -26,6 +26,5 @@ public class MyLearningModClient {
     static void onClientSetup(FMLClientSetupEvent event) {
         // Some client setup code
         MyLearningMod.LOGGER.info("HELLO FROM CLIENT SETUP");
-        MyLearningMod.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
     }
 }
