@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mylearningmod:raw_magical_copper"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "mylearningmod:blocks/magical_copper_ore"
+}

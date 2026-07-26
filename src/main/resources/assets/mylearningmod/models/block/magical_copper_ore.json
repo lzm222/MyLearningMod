@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "mylearningmod:block/magical_copper_ore"
+  }
+}
