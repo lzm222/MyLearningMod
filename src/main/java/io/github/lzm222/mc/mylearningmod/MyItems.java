@@ -8,13 +8,12 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-import static io.github.lzm222.mc.mylearningmod.Blocks.*;
 import static io.github.lzm222.mc.mylearningmod.MyLearningMod.MODID;
 
-public class Items {
+public class MyItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);
 
-    public static final DeferredItem<BlockItem> MAGICAL_COPPER_ORE_ITEM = ITEMS.registerSimpleBlockItem("magical_copper_ore", MAGICAL_COPPER_ORE);
+    public static final DeferredItem<BlockItem> MAGICAL_COPPER_ORE_ITEM = ITEMS.registerSimpleBlockItem("magical_copper_ore", MyBlocks.MAGICAL_COPPER_ORE);
 
     public static final DeferredItem<Item> RAW_MAGICAL_COPPER_ITEM = ITEMS.registerSimpleItem("raw_magical_copper");
     public static final DeferredItem<Item> MAGICAL_COPPER_INGOT_ITEM = ITEMS.registerSimpleItem("magical_copper_ingot");
@@ -29,7 +28,7 @@ public class Items {
     public static void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
             event.insertAfter(
-                    new ItemStack(net.minecraft.world.item.Items.COPPER_ORE),
+                    new ItemStack(Items.COPPER_ORE),
                     MAGICAL_COPPER_ORE_ITEM.toStack(),
                     CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
             );

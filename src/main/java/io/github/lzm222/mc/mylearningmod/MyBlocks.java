@@ -12,7 +12,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import static io.github.lzm222.mc.mylearningmod.MyLearningMod.MODID;
 
-public class Blocks {
+public class MyBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(MODID);
 
     public static final DeferredBlock<Block> MAGICAL_COPPER_ORE = BLOCKS.register(

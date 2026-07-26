@@ -13,10 +13,6 @@ import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
 
-import static io.github.lzm222.mc.mylearningmod.Blocks.BLOCKS;
-import static io.github.lzm222.mc.mylearningmod.Items.CREATIVE_MODE_TABS;
-import static io.github.lzm222.mc.mylearningmod.Items.ITEMS;
-
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
 @Mod(MyLearningMod.MODID)
 public class MyLearningMod {
@@ -32,11 +28,11 @@ public class MyLearningMod {
         modEventBus.addListener(this::commonSetup);
 
         // Register the Deferred Register to the mod event bus so blocks get registered
-        BLOCKS.register(modEventBus);
+        MyBlocks.BLOCKS.register(modEventBus);
         // Register the Deferred Register to the mod event bus so items get registered
-        ITEMS.register(modEventBus);
+        MyItems.ITEMS.register(modEventBus);
         // Register the Deferred Register to the mod event bus so tabs get registered
-        CREATIVE_MODE_TABS.register(modEventBus);
+        MyItems.CREATIVE_MODE_TABS.register(modEventBus);
 
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (ExampleMod) to respond directly to events.
@@ -44,7 +40,7 @@ public class MyLearningMod {
         NeoForge.EVENT_BUS.register(this);
 
         // Register the item to a creative tab
-        modEventBus.addListener(Items::addCreative);
+        modEventBus.addListener(MyItems::addCreative);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
