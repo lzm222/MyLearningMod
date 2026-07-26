@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "magical_copper_ingot",
+  "ingredient": {
+    "item": "mylearningmod:raw_magical_copper"
+  },
+  "result": {
+    "id": "mylearningmod:magical_copper_ingot"
+  }
+}

@@ -17,7 +17,7 @@ public class Items {
     public static final DeferredItem<BlockItem> MAGICAL_COPPER_ORE_ITEM = ITEMS.registerSimpleBlockItem("magical_copper_ore", MAGICAL_COPPER_ORE);
 
     public static final DeferredItem<Item> RAW_MAGICAL_COPPER_ITEM = ITEMS.registerSimpleItem("raw_magical_copper");
-    // public static final DeferredItem<Item> MAGICAL_COPPER_INGOT_ITEM = ITEMS.registerSimpleItem("magical_copper_ingot");
+    public static final DeferredItem<Item> MAGICAL_COPPER_INGOT_ITEM = ITEMS.registerSimpleItem("magical_copper_ingot");
 
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MY_TAB = CREATIVE_MODE_TABS.register("my_tab", () -> CreativeModeTab.builder()
@@ -37,6 +37,7 @@ public class Items {
         if (event.getTabKey() == MY_TAB.getKey()) {
             event.accept(MAGICAL_COPPER_ORE_ITEM);
             event.accept(RAW_MAGICAL_COPPER_ITEM);
+            event.accept(MAGICAL_COPPER_INGOT_ITEM);
         }
     }
 

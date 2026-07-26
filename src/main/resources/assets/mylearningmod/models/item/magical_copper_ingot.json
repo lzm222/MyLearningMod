@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mylearningmod:item/magical_copper_ingot"
+  }
+}
