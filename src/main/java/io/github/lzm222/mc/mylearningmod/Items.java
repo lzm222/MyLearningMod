@@ -2,10 +2,7 @@ package io.github.lzm222.mc.mylearningmod;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
-import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.CreativeModeTab;
-import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.Item;
+import net.minecraft.world.item.*;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -30,8 +27,12 @@ public class Items {
             .build());
     // Add the block items to the building blocks tab
     public static void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
-            event.accept(MAGICAL_COPPER_ORE_ITEM);
+        if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
+            event.insertAfter(
+                    new ItemStack(net.minecraft.world.item.Items.COPPER_ORE),
+                    MAGICAL_COPPER_ORE_ITEM.toStack(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
         }
         if (event.getTabKey() == MY_TAB.getKey()) {
             event.accept(MAGICAL_COPPER_ORE_ITEM);
