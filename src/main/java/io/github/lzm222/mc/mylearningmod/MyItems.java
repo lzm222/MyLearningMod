@@ -28,8 +28,20 @@ public class MyItems {
     public static void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
             event.insertAfter(
-                    new ItemStack(Items.COPPER_ORE),
+                    new ItemStack(Items.DEEPSLATE_COPPER_ORE),
                     MAGICAL_COPPER_ORE_ITEM.toStack(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+        }
+        if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+            event.insertAfter(
+                    new ItemStack(Items.COPPER_INGOT),
+                    MAGICAL_COPPER_INGOT_ITEM.toStack(),
+                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+            );
+            event.insertAfter(
+                    new ItemStack(Items.RAW_COPPER),
+                    RAW_MAGICAL_COPPER_ITEM.toStack(),
                     CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
             );
         }
