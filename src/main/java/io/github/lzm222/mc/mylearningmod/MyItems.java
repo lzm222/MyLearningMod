@@ -2,7 +2,9 @@ package io.github.lzm222.mc.mylearningmod;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.*;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -24,32 +26,41 @@ public class MyItems {
             .withTabsBefore(CreativeModeTabs.COMBAT)
             .icon(() -> RAW_MAGICAL_COPPER_ITEM.get().getDefaultInstance())
             .build());
-    // Add the block items to the building blocks tab
+    public static final CreativeModeTab.TabVisibility DEFAULT_VISIBILITY = CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS;
+
     public static void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
+        // 将物品添加到创造物品栏
+        final ResourceKey<CreativeModeTab> key = event.getTabKey();
+        if (key == CreativeModeTabs.NATURAL_BLOCKS) {
             event.insertAfter(
                     new ItemStack(Items.DEEPSLATE_COPPER_ORE),
                     MAGICAL_COPPER_ORE_ITEM.toStack(),
-                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+                    DEFAULT_VISIBILITY
             );
         }
-        if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+        if (key == CreativeModeTabs.INGREDIENTS) {
             event.insertAfter(
                     new ItemStack(Items.COPPER_INGOT),
                     MAGICAL_COPPER_INGOT_ITEM.toStack(),
-                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+                    DEFAULT_VISIBILITY
             );
             event.insertAfter(
                     new ItemStack(Items.RAW_COPPER),
                     RAW_MAGICAL_COPPER_ITEM.toStack(),
-                    CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+                    DEFAULT_VISIBILITY
             );
         }
-        if (event.getTabKey() == MY_TAB.getKey()) {
+        if (key == MY_TAB.getKey()) {
             event.accept(MAGICAL_COPPER_ORE_ITEM);
             event.accept(RAW_MAGICAL_COPPER_ITEM);
             event.accept(MAGICAL_COPPER_INGOT_ITEM);
         }
     }
 
+    public static void register(IEventBus bus) {
+        // 注册到总线
+        ITEMS.register(bus);
+        CREATIVE_MODE_TABS.register(bus);
+        bus.addListener(MyItems::addCreative);
+    }
 }
