@@ -3,11 +3,11 @@
   "category": "misc",
   "cookingtime": 200,
   "experience": 0.7,
-  "group": "magical_copper_ingot",
   "ingredient": {
-    "item": "mylearningmod:magical_copper_ore"
+    "item": "mylearningmod:raw_magical_copper"
   },
   "result": {
+    "count": 1,
     "id": "mylearningmod:magical_copper_ingot"
   }
 }

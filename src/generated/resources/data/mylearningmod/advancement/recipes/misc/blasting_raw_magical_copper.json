@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_magical_copper": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mylearningmod:raw_magical_copper"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mylearningmod:blasting_raw_magical_copper"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_magical_copper"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mylearningmod:blasting_raw_magical_copper"
+    ]
+  }
+}
