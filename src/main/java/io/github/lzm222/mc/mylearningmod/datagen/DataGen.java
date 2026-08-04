@@ -25,6 +25,11 @@ public class DataGen {
                 new MyRecipeProvider(output, lookupProvider)
         );
 
+        generator.addProvider(
+                event.includeClient(),
+                new MyBlockStateProvider(output, existingFileHelper)
+        );
+
         // TODO 编写其他datagen
     }
 }
