@@ -30,6 +30,11 @@ public class DataGen {
                 new MyBlockStateProvider(output, existingFileHelper)
         );
 
+        generator.addProvider(
+                event.includeClient(),
+                new MyItemModelProvider(output, existingFileHelper)
+        );
+
         // TODO 编写其他datagen
     }
 }
