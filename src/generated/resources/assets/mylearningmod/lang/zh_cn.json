@@ -1,0 +1,10 @@
+{
+  "block.mylearningmod.magical_copper_ore": "神秘铜矿",
+  "item.mylearningmod.magical_copper_ingot": "神秘铜锭",
+  "item.mylearningmod.raw_magical_copper": "神秘粗铜",
+  "itemGroup.mylearningmod": "My Learning Mod",
+  "mylearningmod.configuration.enabled": "是否启用模组(目前还没啥用...)",
+  "mylearningmod.configuration.section.mylearningmod.common.toml": "My Learning Mod Configs",
+  "mylearningmod.configuration.section.mylearningmod.common.toml.title": "My Learning Mod Configs",
+  "mylearningmod.configuration.title": "My Learning Mod Configs"
+}

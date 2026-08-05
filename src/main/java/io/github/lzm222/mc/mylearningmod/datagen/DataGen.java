@@ -35,6 +35,11 @@ public class DataGen {
                 new MyItemModelProvider(output, existingFileHelper)
         );
 
+        generator.addProvider(
+                event.includeClient(),
+                new MyLanguageProvider(output)
+        );
+
         // TODO 编写其他datagen
     }
 }
